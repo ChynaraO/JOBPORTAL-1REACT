@@ -1,0 +1,68 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "postProfile": "Java Developer",
+      "postDesc": "should be good",
+      "reqExperience": 5,
+      "postTechStack": [
+        "Java",
+        "Js",
+        "Ts"
+      ]
+    },
+    {
+      "id": 2,
+      "postProfile": "Ts Developer",
+      "postDesc": "should be good",
+      "reqExperience": 5,
+      "postTechStack": [
+        "Java",
+        "Js",
+        "Ts"
+      ]
+    },
+    {
+      "id": 3,
+      "postProfile": "Js Developer",
+      "postDesc": "should be good",
+      "reqExperience": 5,
+      "postTechStack": [
+        "Java",
+        "Js",
+        "Ts"
+      ]
+    },
+    {
+      "id": 4,
+      "postProfile": "Java Developer",
+      "postDesc": "should be good",
+      "reqExperience": 5,
+      "postTechStack": [
+        "Java",
+        "Js",
+        "Ts"
+      ]
+    },
+    {
+      "id": "4a9f",
+      "name": "Core Buster",
+      "mode": "AMRAP 20",
+      "equipment": [
+        "rack",
+        "barbell",
+        "abmat"
+      ],
+      "exercises": [
+        "15 toes to bars",
+        "10 thrusters",
+        "30 abmat sit-ups"
+      ],
+      "trainerTips": [
+        "Split your toes to bars into two sets maximum",
+        "Go unbroken on the thrusters",
+        "Take the abmat sit-ups as a chance to normalize your breath"
+      ]
+    }
+  ]
+}
